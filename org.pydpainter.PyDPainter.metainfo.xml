@@ -8,8 +8,31 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0</project_license>
   <description>
-    <p>PyDPainter, pronounced "Pied Painter" (like Pied Piper), is an attempt to create a usable pixel art program in Python using PyGame. The original inspiration came from the Commodore Amiga version of Deluxe Paint released by Electronic Arts in 1985. Back then, Deluxe Paint helped define the user interface of a paint program with tool bars, menus, and the novel use of left and right mouse buttons for painting and erasing. After pixel art gave way to photo-realism and high-resolution 24 bit color, Deluxe Paint was largely forgotten for artistic work -- left behind in the ever-progressing march of technology.</p>
+    <p>PyDPainter, pronounced "Pied Painter" (like Pied Piper), is a Deluxe Paint-inspired pixel art editor for modern computers written in Python using PyGame. The original inspiration came from the Commodore Amiga version of Deluxe Paint released by Electronic Arts in 1985. Back then, Deluxe Paint helped define the user interface of a paint program with tool bars, menus, and the novel use of left and right mouse buttons for painting and erasing. After pixel art gave way to photo-realism and high-resolution 24 bit color, Deluxe Paint was largely forgotten for artistic work -- left behind in the ever-progressing march of technology.</p>
     <p>Recently, with a resurgence of all things "retro," low-resolution pixel art and limited color palettes have become popular once again. Many tools to deal with this medium are either too complicated or too crude. This project is an attempt to bring back an old but reliable tool and enhance it with some features to help it better coexist in the modern world.</p>
+<h3>Top Features</h3>
+<ul>
+    <li>Runs on Windows, Mac, and Linux</li>
+    <li>Open Source GPLv3</li>
+    <li>Easy-to-use user interface with tooltips</li>
+    <li>Deluxe Paint III compatible</li>
+    <li>File formats: IFF, ANIM, GIF, BMP, PNG, and more</li>
+    <li>Color Cycling</li>
+    <li>Animation</li>
+    <li>Color gradient fills</li>
+    <li>Complete set of paint tools</li>
+    <li>Painting modes: smear, blend, smooth, and more</li>
+    <li>Symmetry: mirror, tile, and cyclic</li>
+    <li>256 levels of undo</li>
+</ul>
+<h3>Generative AI Notice:</h3>
+<p>Although the majority of the PyDPainter codebase has been hand-written since 2018, enhancements since version 2.3.0 have included the use of generative AI tools. These features were implemented with the help of AI tools:</p>
+<ul>
+    <li>drawing layers</li>
+    <li>visible and isometric grid support</li>
+    <li>drawing tablet support</li>
+    <li>documentation updates</li>
+</ul>
   </description>
   <screenshots>
     <screenshot type="default">
@@ -17,6 +40,10 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2.3.0" date="2026-12-24">
+      <url type="details">https://github.com/mriale/PyDPainter/releases/tag/v2.3.0</url>
+      <description></description>
+    </release>
     <release version="2.2.1" date="2026-01-26" type="stable">
       <url>https://github.com/mriale/PyDPainter/releases/tag/v2.2.1</url>
     </release>
